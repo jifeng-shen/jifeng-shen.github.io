@@ -15,7 +15,7 @@ author_profile: true
    *<font color="blue">Information Fusion</font>*, 127(2026), 103895.(SCI JCR Q1) [code](https://github.com/61s61min/MS2Fusion)   
 5. ICAFusion: Iterative Cross-Attention Guided Feature Fusion for Multispectral Object Detection.   
    **Jifeng Shen**\*, Yifei Chen, Yue Liu, Xin Zuo, Heng Fan, Wankou Yang.  
-   *<font color="blue">Pattern Recognition</font>*, 2024, 145: 109913. (SCI JCR Q1)🏆🔥(Pattern Recognition Best Paper Award 2023/24) [code](https://github.com/chanchanchan97/ICAFusion)
+   *<font color="blue">Pattern Recognition</font>*, 2024, 145: 109913. (SCI JCR Q1)🏆🔥(*<font color="red">Pattern Recognition Best Paper Award 2023/24<font color="red">*) [code](https://github.com/chanchanchan97/ICAFusion)
 6. SSPNet: Scale and Spatial Priors Guided Generalizable and Interpretable Pedestrian Attribute Recognition.  
    **Jifeng Shen**\*, Teng Guo, Xin Zuo, Heng Fan, Wankou Yang.  
    *<font color="blue">Pattern Recognition</font>*, 2024, 148: 110194. (SCI JCR Q1) [code](https://github.com/guotengg/SSPNet)

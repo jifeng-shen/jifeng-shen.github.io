@@ -175,6 +175,9 @@ author_profile: true
 58. L1-SNLDA: A novel sparse null space linear discriminant analysis for NIR-based geographical origin discrimination of Chinese wolfberry.
      Xiaohong Wu, Xiao Zhu, **Jifeng Shen**, Bin Wu.  
     *<font color="blue">Chemometrics and Intelligent Laboratory Systems</font>*, 280, 2027, 105953.
+59. Enhancing geometric reliability in two-stage zero-shot 6D object pose estimation.
+     Guangle Jin,  Xin Zuo, Jifeng Shen, Jinlong Shi, Xin Shu, Qiang Qian, Dan Xu.  
+    *<font color="blue">The Visual Computer</font>*, 2026, accepted.
     
 
 # Conference Papers

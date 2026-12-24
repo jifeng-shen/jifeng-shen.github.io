@@ -12,7 +12,7 @@ author_profile: true
    *<font color="blue">Pattern Recognition</font>*, 176(2026), 113189.(SCI JCR Q1) [code](https://github.com/61s61min/IRDFusion)   
 4. Multispectral State-Space Feature Fusion: Bridging Shared and Cross-Parametric Interactions for Object Detection.   
    **Jifeng Shen**\*, Haibo Zhan, Shaohua Dong, Xin Zuo, Wankou Yang, Haibin Ling.   
-   *<font color="blue">Information Fusion</font>*, 127(2026), 103895.(SCI JCR Q1) [code](https://github.com/61s61min/MS2Fusion   
+   *<font color="blue">Information Fusion</font>*, 127(2026), 103895.(SCI JCR Q1) [code](https://github.com/61s61min/MS2Fusion)   
 5. ICAFusion: Iterative Cross-Attention Guided Feature Fusion for Multispectral Object Detection.   
    **Jifeng Shen**\*, Yifei Chen, Yue Liu, Xin Zuo, Heng Fan, Wankou Yang.  
    *<font color="blue">Pattern Recognition</font>*, 2024, 145: 109913. (SCI JCR Q1)🏆🔥([🎖️*<font color="red"><strong> Best Paper Award 2023/24 </strong></font>*](https://www.sciencedirect.com/journal/pattern-recognition/about/awards/pattern-recognition-awards-2025-2026)) [code](https://github.com/chanchanchan97/ICAFusion)
